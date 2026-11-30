@@ -109,6 +109,17 @@
                      "description":  "App catalog and plugin host (Material 3 Expressive)",
                      "name":  "FerOS Store",
                      "sha256":  "aa13425f188b2bbaa1912c2188190924f0acb2b15078b944ee59dd9ad218bec6"
+                 },
+                 {
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSVPN.apk",
+                     "id":  "io.nekohasekai.sfa",
+                     "filename":  "FerOSVPN.apk",
+                     "size":  36993735,
+                     "version":  "1.14.6",
+                     "category":  "tools",
+                     "description":  "sing-box: VPN + DPI evasion (TLS fragmentation, DoH/DoT)",
+                     "name":  "FerOS VPN",
+                     "sha256":  "8b4d39ac747e86ad88b0f45db299e2cff289dfa9b3ba66e16c612b63b0838f16"
                  }
              ],
     "repo":  "FerOS-Apps",
