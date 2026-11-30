@@ -103,12 +103,12 @@
                      "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSStore.apk",
                      "id":  "com.feros.store",
                      "filename":  "FerOSStore.apk",
-                     "size":  38128,
+                     "size":  42224,
                      "version":  "2.2",
                      "category":  "system",
                      "description":  "App catalog and plugin host (Material 3 Expressive)",
                      "name":  "FerOS Store",
-                     "sha256":  "aa13425f188b2bbaa1912c2188190924f0acb2b15078b944ee59dd9ad218bec6"
+                     "sha256":  "8218e89a2668c5308dae7fcbab8a76ab13393b7e9d69f3d9531c315c7a67d57d"
                  },
                  {
                      "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSVPN.apk",
