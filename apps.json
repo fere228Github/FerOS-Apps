@@ -8,7 +8,8 @@
                      "filename":  "FerOSBeam.apk",
                      "name":  "FerOS Beam",
                      "description":  "LAN file transfer, HTTP 8917 + WebDAV + mDNS",
-                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSBeam.apk"
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSBeam.apk",
+                     "sha256":  "3a05008eca956bdc43cf35f2816e933a160c97e1fb8e12bfcc436792d6a156e1"
                  },
                  {
                      "size":  526216,
@@ -18,7 +19,8 @@
                      "filename":  "FerOSBeamV2.apk",
                      "name":  "FerOS Beam v2",
                      "description":  "QR pairing + HTTPS/TLS, port 8918",
-                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSBeamV2.apk"
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSBeamV2.apk",
+                     "sha256":  "1d0539114ed986cff8749b1d078a3d6bdd4994f0120672b5b72ef4d642f6ca86"
                  },
                  {
                      "size":  34568,
@@ -28,7 +30,8 @@
                      "filename":  "FerOSCare.apk",
                      "name":  "FerOS Care",
                      "description":  "Privacy/network/battery dashboard",
-                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSCare.apk"
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSCare.apk",
+                     "sha256":  "f148744bc92917dbcc69e8c43a966ffa62fcdf1c1c0dfbde7c72fbf422593202"
                  },
                  {
                      "size":  26320,
@@ -38,7 +41,8 @@
                      "filename":  "FerOSDrop.apk",
                      "name":  "FerOS Drop",
                      "description":  "Quick Settings tile for fast file send",
-                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSDrop.apk"
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSDrop.apk",
+                     "sha256":  "7499b42570f9484091f002c28277a7b283183dd0c170be029e4781c17559b412"
                  },
                  {
                      "size":  25982,
@@ -48,7 +52,8 @@
                      "filename":  "FerOSUpdate.apk",
                      "name":  "FerOS Update",
                      "description":  "FerOS OTA updater with changelog",
-                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSUpdate.apk"
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSUpdate.apk",
+                     "sha256":  "ce314a6e96a6775b8ab36588ce9e3feb31c39a56c2cd40476e6dcc583108c493"
                  },
                  {
                      "size":  71708,
@@ -58,7 +63,8 @@
                      "filename":  "FerOSSetup.apk",
                      "name":  "FerOS Setup",
                      "description":  "First-boot setup wizard",
-                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSSetup.apk"
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSSetup.apk",
+                     "sha256":  "d97b5f727ce09827556d55025d2f0dfd9d44249f34487f04cd22134b46ea9b7b"
                  },
                  {
                      "size":  127899867,
@@ -68,7 +74,8 @@
                      "filename":  "FerOSTerminal.apk",
                      "name":  "FerOS Terminal",
                      "description":  "Termux terminal",
-                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSTerminal.apk"
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSTerminal.apk",
+                     "sha256":  "4eaa1f0f993f5567b30f4127274afa86994a6fc68b54dc2f2cda379387116f52"
                  },
                  {
                      "size":  4543637,
@@ -78,7 +85,8 @@
                      "filename":  "FerOSNHKeyboard.apk",
                      "name":  "FerOS Keyboard",
                      "description":  "Hacker\u0027s Keyboard",
-                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSNHKeyboard.apk"
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSNHKeyboard.apk",
+                     "sha256":  "105360212db8e47b0b5cf5116017a6e53e11b3da9ac43703e9b06f9d967acaa2"
                  },
                  {
                      "size":  8542,
@@ -88,7 +96,19 @@
                      "filename":  "FerOSAccent.apk",
                      "name":  "FerOS Accent",
                      "description":  "FerOS RRO accent theme",
-                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSAccent.apk"
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSAccent.apk",
+                     "sha256":  "71e54f29f480419e830216775663427335c831e85612d43fe7b741d4e5b841d1"
+                 },
+                 {
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSStore.apk",
+                     "id":  "com.feros.store",
+                     "filename":  "FerOSStore.apk",
+                     "size":  38128,
+                     "version":  "2.2",
+                     "category":  "system",
+                     "description":  "App catalog and plugin host (Material 3 Expressive)",
+                     "name":  "FerOS Store",
+                     "sha256":  "28e5b9fefb7b2226ea6a8019f47199549114ecde27e3708836d24774b2951740"
                  }
              ],
     "repo":  "FerOS-Apps",
