@@ -1,0 +1,97 @@
+﻿{
+    "apps":  [
+                 {
+                     "size":  70874,
+                     "version":  "2.2",
+                     "id":  "com.feros.beam",
+                     "category":  "transfer",
+                     "filename":  "FerOSBeam.apk",
+                     "name":  "FerOS Beam",
+                     "description":  "LAN file transfer, HTTP 8917 + WebDAV + mDNS",
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSBeam.apk"
+                 },
+                 {
+                     "size":  526216,
+                     "version":  "2.2",
+                     "id":  "com.feros.beamv2",
+                     "category":  "transfer",
+                     "filename":  "FerOSBeamV2.apk",
+                     "name":  "FerOS Beam v2",
+                     "description":  "QR pairing + HTTPS/TLS, port 8918",
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSBeamV2.apk"
+                 },
+                 {
+                     "size":  34568,
+                     "version":  "2.2",
+                     "id":  "com.feros.care",
+                     "category":  "privacy",
+                     "filename":  "FerOSCare.apk",
+                     "name":  "FerOS Care",
+                     "description":  "Privacy/network/battery dashboard",
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSCare.apk"
+                 },
+                 {
+                     "size":  26320,
+                     "version":  "2.2",
+                     "id":  "com.feros.drop",
+                     "category":  "transfer",
+                     "filename":  "FerOSDrop.apk",
+                     "name":  "FerOS Drop",
+                     "description":  "Quick Settings tile for fast file send",
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSDrop.apk"
+                 },
+                 {
+                     "size":  25982,
+                     "version":  "2.2",
+                     "id":  "com.feros.update",
+                     "category":  "system",
+                     "filename":  "FerOSUpdate.apk",
+                     "name":  "FerOS Update",
+                     "description":  "FerOS OTA updater with changelog",
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSUpdate.apk"
+                 },
+                 {
+                     "size":  71708,
+                     "version":  "2.2",
+                     "id":  "com.feros.setup",
+                     "category":  "system",
+                     "filename":  "FerOSSetup.apk",
+                     "name":  "FerOS Setup",
+                     "description":  "First-boot setup wizard",
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSSetup.apk"
+                 },
+                 {
+                     "size":  127899867,
+                     "version":  "2.2",
+                     "id":  "com.termux",
+                     "category":  "tools",
+                     "filename":  "FerOSTerminal.apk",
+                     "name":  "FerOS Terminal",
+                     "description":  "Termux terminal",
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSTerminal.apk"
+                 },
+                 {
+                     "size":  4543637,
+                     "version":  "2.2",
+                     "id":  "org.pocketworkstation.pckeyboard",
+                     "category":  "tools",
+                     "filename":  "FerOSNHKeyboard.apk",
+                     "name":  "FerOS Keyboard",
+                     "description":  "Hacker\u0027s Keyboard",
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSNHKeyboard.apk"
+                 },
+                 {
+                     "size":  8542,
+                     "version":  "2.2",
+                     "id":  "com.feros.overlay.accent",
+                     "category":  "theme",
+                     "filename":  "FerOSAccent.apk",
+                     "name":  "FerOS Accent",
+                     "description":  "FerOS RRO accent theme",
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSAccent.apk"
+                 }
+             ],
+    "repo":  "FerOS-Apps",
+    "updated":  "2026-11-30",
+    "version":  "2.2"
+}
