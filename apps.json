@@ -108,7 +108,7 @@
                      "category":  "system",
                      "description":  "App catalog and plugin host (Material 3 Expressive)",
                      "name":  "FerOS Store",
-                     "sha256":  "28e5b9fefb7b2226ea6a8019f47199549114ecde27e3708836d24774b2951740"
+                     "sha256":  "aa13425f188b2bbaa1912c2188190924f0acb2b15078b944ee59dd9ad218bec6"
                  }
              ],
     "repo":  "FerOS-Apps",
