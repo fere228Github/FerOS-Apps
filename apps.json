@@ -12,7 +12,7 @@
                      "sha256":  "3a05008eca956bdc43cf35f2816e933a160c97e1fb8e12bfcc436792d6a156e1"
                  },
                  {
-                     "size":  526216,
+                     "size":  526430,
                      "version":  "2.2",
                      "id":  "com.feros.beamv2",
                      "category":  "transfer",
@@ -20,7 +20,7 @@
                      "name":  "FerOS Beam v2",
                      "description":  "QR pairing + HTTPS/TLS, port 8918",
                      "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSBeamV2.apk",
-                     "sha256":  "1d0539114ed986cff8749b1d078a3d6bdd4994f0120672b5b72ef4d642f6ca86"
+                     "sha256":  "000fc5d2b45f64d63af6628d95270011f77994d614eb730ee07cff1aa3c1a8ae"
                  },
                  {
                      "size":  34568,
