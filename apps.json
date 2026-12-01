@@ -120,6 +120,17 @@
                      "description":  "sing-box: VPN + DPI evasion (TLS fragmentation, DoH/DoT)",
                      "name":  "FerOS VPN",
                      "sha256":  "8b4d39ac747e86ad88b0f45db299e2cff289dfa9b3ba66e16c612b63b0838f16"
+                 },
+                 {
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSVpnHub.apk",
+                     "id":  "com.feros.vpnhub",
+                     "filename":  "FerOSVpnHub.apk",
+                     "size":  42102,
+                     "version":  "1.0",
+                     "category":  "tools",
+                     "description":  "VPN subscriptions, all protocols, proxy finder, service ping",
+                     "name":  "FerOS VPN Hub",
+                     "sha256":  "4a8bd25fd06243b1166a7f919e4d21adcaa44e9f9792054b16006ec2d0767dc9"
                  }
              ],
     "repo":  "FerOS-Apps",
