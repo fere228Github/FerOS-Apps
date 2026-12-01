@@ -131,6 +131,17 @@
                      "description":  "VPN subscriptions, all protocols, proxy finder, service ping",
                      "name":  "FerOS VPN Hub",
                      "sha256":  "4a8bd25fd06243b1166a7f919e4d21adcaa44e9f9792054b16006ec2d0767dc9"
+                 },
+                 {
+                     "url":  "https://github.com/fere228Github/FerOS-Apps/releases/download/v2.2/FerOSNewYear.apk",
+                     "id":  "com.feros.newyear",
+                     "filename":  "FerOSNewYear.apk",
+                     "size":  25432,
+                     "version":  "1.0",
+                     "category":  "seasonal",
+                     "description":  "Countdown to New Year + midnight tree animation (self-removes Jan 1)",
+                     "name":  "FerOS New Year",
+                     "sha256":  "522ce4d718bec62380223b32fda4fb2c0a174319d3ee2b5db44aa734e35d6d31"
                  }
              ],
     "repo":  "FerOS-Apps",
